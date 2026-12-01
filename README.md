@@ -16,10 +16,10 @@ Desenvolvimento web, lógica de programação e construção de aplicações pr�
 
 ### Sobre mim
 
-Sou estudante de **Engenharia da Computação** na **Universidade Ceuma**, focada em desenvolvimento web e resolução de problemas. Transformo o que aprendo nas aulas e nos estudos diários em projetos reais, versionando tudo com **Git e GitHub** e buscando evoluir na prática[cite: 1].
+Sou estudante de **Engenharia da Computação** na **Universidade Ceuma**, focada em desenvolvimento web e resolução de problemas. Transformo o que aprendo nas aulas e nos estudos diários em projetos reais, versionando tudo com **Git e GitHub** e buscando evoluir na prática.
 
 - **Em andamento:** **Manual de Sobrevivência do Aluno** — projeto em desenvolvimento.
-- **Abertas oportunidades:** estágio, jovem aprendiz ou projetos iniciais em tecnologia[cite: 1].
+- **Abertas oportunidades:** estágio, jovem aprendiz ou projetos iniciais em tecnologia.
 
 ---
 
@@ -41,13 +41,13 @@ Sou estudante de **Engenharia da Computação** na **Universidade Ceuma**, focad
 | Projeto | Status | Descrição | Link |
 | :--- | :---: | :--- | :--- |
 | **Manual de Sobrevivência do Aluno** | Em andamento | Projeto em construção voltado à rotina e organização acadêmica. | Em breve |
-| **Diretório de Usuários (SPA React)** | Concluído | Aplicação SPA em React com rotas, consumo de API REST, busca e responsividade[cite: 1]. | [Repositório](https://github.com/jamilyleocadio/entregavel8DIDR) |
-| **Verificação de Veracidade** | Concluído | Projeto front-end para apoiar a checagem de informações e prevenção a golpes digitais[cite: 1]. | [Repositório](https://github.com/Wolim-a/Trilha-Front-end) |
+| **Diretório de Usuários (SPA React)** | Concluído | Aplicação SPA em React com rotas, consumo de API REST, busca e responsividade . | [Repositório](https://github.com/jamilyleocadio/entregavel8DIDR) |
+| **Verificação de Veracidade** | Concluído | Projeto front-end para apoiar a checagem de informações e prevenção a golpes digitais. | [Repositório](https://github.com/Wolim-a/Trilha-Front-end) |
 
 ---
 
 ### Contato
 
-- **E-mail:** [evelenjamilly38@gmail.com](mailto:evelenjamilly38@gmail.com)[cite: 1]
-- **LinkedIn:** [linkedin.com/in/jamily-leocadio-322635427](https://www.linkedin.com/in/jamily-leocadio-322635427)[cite: 1]
-- **GitHub:** [github.com/jamilyleocadio](https://github.com/jamilyleocadio)[cite: 1]
+- **E-mail:** [evelenjamilly38@gmail.com](mailto:evelenjamilly38@gmail.com)
+- **LinkedIn:** [linkedin.com/in/jamily-leocadio-322635427](https://www.linkedin.com/in/jamily-leocadio-322635427)
+- **GitHub:** [github.com/jamilyleocadio](https://github.com/jamilyleocadio)
